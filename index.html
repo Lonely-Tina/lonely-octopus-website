@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lonely Octopus AI Mentorship Program</title>
+    <style>
+        /* Reset styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* General container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        /* Hero section with gradient background */
+        .hero {
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            position: relative;
+            height: 80vh;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        .hero .cta-btn {
+            padding: 0.8rem 2rem;
+            background: #7f5af0;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        .hero .cta-btn:hover {
+            background: #533dcd;
+        }
+        /* Section headings */
+        section {
+            padding: 4rem 0;
+        }
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        /* Features section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .feature {
+            background: #f5f5ff;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .feature h3 {
+            margin-bottom: 0.5rem;
+        }
+        .feature p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        /* Timeline section */
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .timeline-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+        .timeline-step .number {
+            flex-shrink: 0;
+            background: #7f5af0;
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+        .timeline-step .content h4 {
+            margin-bottom: 0.25rem;
+        }
+        .timeline-step .content p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        /* Testimonials section */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .testimonial {
+            background: #f5f5ff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        .testimonial .author {
+            font-weight: bold;
+            color: #333;
+        }
+        /* Team section */
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+        .team-member {
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: #f5f5ff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .team-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+        .team-member h4 {
+            margin-bottom: 0.25rem;
+        }
+        .team-member p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        /* FAQ section */
+        .faq-item {
+            margin-bottom: 1rem;
+        }
+        .faq-item summary {
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .faq-item p {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        /* Footer */
+        footer {
+            background: #1c2541;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Master AI in 8 Weeks</h1>
+            <p>Personalized mentorship, hands-on projects, and a supportive community to accelerate your AI journey.</p>
+            <a href="#" class="cta-btn">Join the Waitlist</a>
+        </div>
+    </section>
+    <!-- Value Proposition Section -->
+    <section id="value">
+        <div class="container">
+            <h2>Why Choose Lonely Octopus?</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Personalized Learning</h3>
+                    <p>Get a custom study plan tailored to your skills and career goals, refined weekly by your mentor.</p>
+                </div>
+                <div class="feature">
+                    <h3>Real Company Projects</h3>
+                    <p>Work on authentic AI projects for startups, building a portfolio that employers will love.</p>
+                </div>
+                <div class="feature">
+                    <h3>Expert Guidance</h3>
+                    <p>Receive one-on-one feedback and mentorship from experienced AI engineers every week.</p>
+                </div>
+                <div class="feature">
+                    <h3>Community & Networking</h3>
+                    <p>Join a vibrant community of peers and professionals to expand your network and opportunities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Program Timeline Section -->
+    <section id="timeline">
+        <div class="container">
+            <h2>Your 8-Week Journey</h2>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="number">1</div>
+                    <div class="content">
+                        <h4>Orientation & Goal Setting</h4>
+                        <p>Week 1: Establish your learning objectives and outline your personalized curriculum with your mentor.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="number">2</div>
+                    <div class="content">
+                        <h4>Foundational Study</h4>
+                        <p>Week 2-3: Dive into AI fundamentals through curated materials and interactive sessions.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="number">3</div>
+                    <div class="content">
+                        <h4>Hands-on Labs</h4>
+                        <p>Week 4-5: Apply concepts with practical labs and mini-projects under mentor guidance.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="number">4</div>
+                    <div class="content">
+                        <h4>Real Project Execution</h4>
+                        <p>Week 6-7: Work on a real-world AI project for a startup, gaining tangible experience.</p>
+                    </div>
+                </div>
+                <div class="timeline-step">
+                    <div class="number">5</div>
+                    <div class="content">
+                        <h4>Showcase & Next Steps</h4>
+                        <p>Week 8: Present your project, receive feedback, and learn about career opportunities post-program.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>“This program transformed my understanding of AI. The personalized approach and real projects gave me confidence to pursue a career in data science.”</p>
+                    <span class="author">— Alex M., Data Scientist at StartupX</span>
+                </div>
+                <div class="testimonial">
+                    <p>“The mentorship I received was invaluable. I built a strong portfolio and landed an internship within weeks of completing the program.”</p>
+                    <span class="author">— Priya K., AI Intern at TechCorp</span>
+                </div>
+                <div class="testimonial">
+                    <p>“Joining Lonely Octopus was the best decision for my career. The network and opportunities I gained are unmatched.”</p>
+                    <span class="author">— Daniel S., Machine Learning Engineer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team Section -->
+    <section id="team">
+        <div class="container">
+            <h2>Meet Your Mentors</h2>
+            <div class="team">
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/100" alt="Tina Huang">
+                    <h4>Tina Huang</h4>
+                    <p>AI engineer with 8+ years at Apple and a YouTube community of over 1 million learners. Tina is passionate about teaching and demystifying AI.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/100" alt="Ibraheem Ali">
+                    <h4>Ibraheem Ali</h4>
+                    <p>ML engineer with experience at Meta and Google, focusing on large-scale models and knowledge distillation. He loves building community and guiding newcomers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <details>
+                        <summary>What are the prerequisites?</summary>
+                        <p>No prior coding experience required. We tailor the curriculum to match your starting level.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <details>
+                        <summary>When does the next cohort start?</summary>
+                        <p>Our next cohort begins in November 2025. Join the waitlist to secure your spot and be notified when applications open.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <details>
+                        <summary>How much time should I allocate weekly?</summary>
+                        <p>On average, participants dedicate 10–15 hours per week between study, mentor calls, and project work.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Lonely Octopus. All rights reserved.</p>
+        <p>Contact us at <a href="mailto:info@lonelyoctopus.com" style="color:#a599e9;">info@lonelyoctopus.com</a></p>
+    </footer>
+</body>
+</html>
